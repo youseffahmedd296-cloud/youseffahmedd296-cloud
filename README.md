@@ -1,16 +1,100 @@
-## Hi there 👋
+# Hi, I'm Yousef Ahmed 👋
 
-<!--
-**youseffahmedd296-cloud/youseffahmedd296-cloud** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## 🚀 AI & Data Science Engineering Student
 
-Here are some ideas to get you started:
+I'm **Yousef Ahmed**, a 4th-year Engineering student specializing in **Artificial Intelligence & Data Science** at the **French University in Egypt (UFE)**.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+I'm passionate about Machine Learning, Data Science, Computer Vision, and solving real-world problems through AI. I enjoy building projects, learning new technologies, and continuously improving my programming and analytical skills.
+
+---
+
+## 🎓 Education
+
+**French University in Egypt (UFE)**
+- B.Sc. Engineering
+- Major: Artificial Intelligence & Data Science
+- Fourth Year Student
+
+---
+
+## 💻 Technical Skills
+
+### Programming Languages
+- Python
+- Java
+- C++
+- SQL
+
+### AI & Data Science
+- Machine Learning
+- Data Analysis
+- Data Visualization
+- Scikit-learn
+- Pandas
+- NumPy
+
+### Web Development
+- HTML
+- CSS
+- JavaScript
+- PHP
+- Bootstrap
+
+### Tools
+- Git & GitHub
+- VS Code
+- Jupyter Notebook
+- Google Colab
+- Arduino IDE
+
+---
+
+## 📂 Featured Projects
+
+### 🚆 Railway Reservation System
+Desktop application using C++ and Data Structures.
+
+### 🛰️ Satellite Image Classification
+Land-use classification using Machine Learning for smart city planning.
+
+### 🌡️ AI Leg Disease Detection
+AI-powered healthcare project using Raspberry Pi, thermal sensors, and computer vision.
+
+### 🛒 Online Shoppers Intention Prediction
+Machine Learning model to predict customer purchasing behavior.
+
+---
+
+## 📚 Training & Experience
+
+- AI Trainee – National Telecommunication Institute (NTI)
+- Orange Business Summer Internship
+
+---
+
+## 🌱 Currently Learning
+
+- Deep Learning
+- Computer Vision
+- Large Language Models (LLMs)
+- MLOps
+
+---
+
+## 📫 Connect with Me
+
+- LinkedIn: https://linkedin.com/in/YOUR-LINK
+- GitHub: https://github.com/YOUR-USERNAME
+- Email: YOUR_EMAIL
+
+---
+
+## 📊 GitHub Stats
+
+![Yousef's GitHub stats](https://github-readme-stats.vercel.app/api?username=YOUR_USERNAME&show_icons=true&theme=tokyonight)
+
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_USERNAME&layout=compact&theme=tokyonight)
+
+---
+
+⭐ Always learning, always building, and always excited about Artificial Intelligence.

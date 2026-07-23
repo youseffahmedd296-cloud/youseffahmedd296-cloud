@@ -85,7 +85,7 @@ Machine Learning model to predict customer purchasing behavior.
 
 - LinkedIn: https://linkedin.com/in/YOUR-LINK
 - GitHub: https://github.com/YOUR-USERNAME
-- Email: YOUR_EMAIL
+- Email: youseffahmedd296@gmail.com
 
 ---
 
